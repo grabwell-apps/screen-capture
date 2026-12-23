@@ -1,9 +1,9 @@
 #!/bin/zsh
-# Builds Grabwell Capture and wraps it in a .app in ./build. Every name and identifier comes from branding.env.
+# Builds Grabwell Capture and wraps it in a .app in ./build. Its name, identifiers and version come from app.env.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CONFIG=${1:-release}
-source "${BRANDING_FILE:-./branding.env}"
+source "${APP_ENV_FILE:-./app.env}"
 
 # At most BUILD_JOBS compilers at once (default 2), at low priority, so the build doesn't take over the Mac.
 JOBS="${BUILD_JOBS:-2}"

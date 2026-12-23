@@ -75,7 +75,7 @@ enum System {
 
 func L(_ s: String) -> String { NSLocalizedString(s, comment: "") }
 
-/// The product name from Info.plist (set by build-app.sh from branding.env).
+/// The product name from Info.plist (set by build-app.sh from app.env).
 var appName: String {
     Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Grabwell Capture"
 }
