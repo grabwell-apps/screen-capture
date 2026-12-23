@@ -105,6 +105,11 @@ upload it, or open a web service such as Translate yourself.
 ./scripts/selftest.sh       # unit tests and an off-screen self-test
 ```
 
+## Which app next?
+
+Grabwell Utilities makes free Mac apps. Tell us which one you'd like next, or vote for other people's ideas, in
+[app requests](https://github.com/grabwell-apps/app-requests).
+
 ## Licence
 
 MIT: see [LICENSE](LICENSE). What's new in each version is in [CHANGELOG.md](CHANGELOG.md).
